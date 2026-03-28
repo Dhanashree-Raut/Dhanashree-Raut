@@ -17,7 +17,7 @@
 I'm a **Computer Engineering graduate** from Mumbai with a passion for building full-stack web applications that are both functional and elegant. I love turning complex problems into clean, intuitive digital experiences — from backend logic to polished UIs.
 
 - 🔭 Currently building and exploring projects in **Django, React & Node.js**
-- 🌱 Always sharpening my skills in **DSA, System Design & Cloud**
+- 🌱 Always sharpening my skills in **DSA and System Design **
 - 💡 I enjoy working across the stack — databases, APIs, and everything in between
 - 📍 Based in **Mumbai, India**
 
